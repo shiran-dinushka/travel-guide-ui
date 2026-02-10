@@ -3,7 +3,7 @@ import React from "react";
 export default function Navbar() {
   return (
     <div>
-      <nav className="border-b border-gray-200 p-3 text-black z-10 backdrop-blur-sm bg-white/30 fixed w-full top-0 left-0">
+      <nav className="p-3 text-black z-10 backdrop-blur-sm bg-white/30 fixed w-full top-0 left-0">
         <div className="grid grid-flow-col gap-4 ">
           <div className="col-span-2 text-center text-xl font-bold flex justify-center items-center">
             Travel Guide
